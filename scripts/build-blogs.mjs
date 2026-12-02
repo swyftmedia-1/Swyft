@@ -116,7 +116,7 @@ function parsePost(filePath) {
     description,
     date,
     featuredImage: String(meta.featured_image || '').trim(),
-    author: String(meta.author || 'Swyft Media Productions').trim(),
+    author: String(meta.author || 'Swyft Media').trim(),
     category: String(meta.category || '').trim(),
     tags: String(meta.tags || '').split(',').map((tag) => tag.trim()).filter(Boolean),
     published: meta.published === true,
@@ -350,7 +350,7 @@ function head({ title, description, canonical, image = '', type = 'website', dat
 
   const articleTags = type === 'article' ? `
     <meta property="article:published_time" content="${escapeHtml(date)}">
-    <meta property="article:author" content="Swyft Media Productions">` : '';
+    <meta property="article:author" content="Swyft Media">` : '';
 
   return `<!doctype html>
 <html lang="en">
@@ -359,11 +359,11 @@ function head({ title, description, canonical, image = '', type = 'website', dat
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${safeTitle}</title>
 <meta name="description" content="${safeDesc}">
-<meta name="author" content="Swyft Media Productions">
+<meta name="author" content="Swyft Media">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="${safeCanonical}">
 <link rel="sitemap" type="application/xml" title="Sitemap" href="../sitemap.xml">
-<meta property="og:site_name" content="Swyft Media Productions">
+<meta property="og:site_name" content="Swyft Media">
 <meta property="og:locale" content="en_IN">
 <meta property="og:type" content="${type}">
 <meta property="og:title" content="${safeTitle}">
@@ -423,7 +423,7 @@ function header(active = false) {
 
   return `<header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="../index.html" aria-label="Swyft Media home"><img src="../swyft-media-logo-horizontal.webp" alt="Swyft Media Productions" width="460" height="100" decoding="async"></a>
+      <a class="brand" href="../index.html" aria-label="Swyft Media home"><img src="../swyft-media-logo-horizontal.webp" alt="Swyft Media" width="460" height="100" decoding="async"></a>
       <button class="menu-toggle" type="button" aria-controls="swyft-main-nav" aria-expanded="false" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
       <nav class="main-nav" id="swyft-main-nav" aria-label="Main navigation">${navLinks.map(([label, href]) => `<a${(active && label === 'Business Stories') ? ' aria-current="page"' : ''} href="${href}">${label}</a>`).join('')}</nav>
       ${social}
@@ -432,7 +432,7 @@ function header(active = false) {
 }
 
 function footer() {
-  return `<footer class="footer"><div class="container"><div class="footer-grid"><div class="footer-about"><a aria-label="Swyft Media home" href="../index.html"><img alt="Swyft Media Productions" class="footer-logo" decoding="async" height="100" loading="lazy" src="../swyft-media-logo-horizontal.webp" width="460"/></a><p>From PR to pixels, we help brands build a clear voice, a stronger presence and measurable momentum.</p><div aria-label="Swyft Media social links" class="footer-social"><a aria-label="Instagram" href="https://www.instagram.com/swyftmediapr/" rel="noopener noreferrer" target="_blank" title="Instagram"><svg aria-hidden="true" viewBox="0 0 24 24"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r=".8"></circle></svg></a><a aria-label="Linkedin" href="https://www.linkedin.com/company/swyft-media-productions" rel="noopener noreferrer" target="_blank" title="Linkedin"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 9v10M5 5.5v.1M10 19v-6a4 4 0 0 1 8 0v6M10 9v10"></path><circle cx="5" cy="5.5" r="1"></circle></svg></a><a aria-label="Facebook" href="https://www.facebook.com/p/SwYft-Media-ProductionS-61560788151421/" rel="noopener noreferrer" target="_blank" title="Facebook"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14.2 21v-8h2.7l.4-3.2h-3.1V7.7c0-.9.3-1.5 1.6-1.5h1.7V3.3c-.3 0-1.4-.1-2.7-.1-2.7 0-4.5 1.6-4.5 4.6v2H7.5V13h2.8v8z" fill="currentColor" stroke="none"></path></svg></a></div></div><div class="footer-col"><h3>What we do</h3><a href="../services.html">Brand strategy</a><a href="../services.html">Digital marketing</a><a href="../services.html">Public relations</a><a href="../services.html">Web development</a><a href="../services.html">SEO &amp; performance</a></div><div class="footer-col"><h3>Explore</h3><a href="../about.html">About us</a><a href="../projects.html">Projects</a><a href="../people.html">Our people</a><a href="../blog/index.html">Business Stories</a><a href="../admin/">Publisher access</a><a href="../swyft-pass.html">Swyft Pass</a><a href="../contact.html">Contact</a></div><div class="footer-col"><h3>Talk to our team</h3><p><strong>Ahmedabad</strong><br/>707, Iscon Elegance, Near Shapath-V, S.G. Highway, Ahmedabad 380015<br/><a href="tel:07966168548">079 6616 8548</a><br/><a href="tel:+917096427107">+91 70964 27107</a><br/><a href="tel:+919978994010">+91 99789 94010</a><br/><a href="mailto:info@swyftmedia.in">info@swyftmedia.in</a></p><p><strong>Gandhidham</strong><br/>Plot No. 108, Sector 1A, Gandhidham-Kutch, Gujarat 370201<br/><a href="tel:+919512470015">+91 95124 70015</a><br/><a href="mailto:info@swyftmedia.in">info@swyftmedia.in</a></p></div></div><div class="footer-bottom"><span>© <span data-current-year="">${new Date().getUTCFullYear()}</span> Swyft Media Productions. All rights reserved.</span><span>Branding · Digital · PR · Creative</span></div></div></footer>`;
+  return `<footer class="footer"><div class="container"><div class="footer-grid"><div class="footer-about"><a aria-label="Swyft Media home" href="../index.html"><img alt="Swyft Media" class="footer-logo" decoding="async" height="100" loading="lazy" src="../swyft-media-logo-horizontal.webp" width="460"/></a><p>From PR to pixels, we help brands build a clear voice, a stronger presence and measurable momentum.</p><div aria-label="Swyft Media social links" class="footer-social"><a aria-label="Instagram" href="https://www.instagram.com/swyftmediapr/" rel="noopener noreferrer" target="_blank" title="Instagram"><svg aria-hidden="true" viewBox="0 0 24 24"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r=".8"></circle></svg></a><a aria-label="Linkedin" href="https://www.linkedin.com/company/swyft-media-productions" rel="noopener noreferrer" target="_blank" title="Linkedin"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 9v10M5 5.5v.1M10 19v-6a4 4 0 0 1 8 0v6M10 9v10"></path><circle cx="5" cy="5.5" r="1"></circle></svg></a><a aria-label="Facebook" href="https://www.facebook.com/p/SwYft-Media-ProductionS-61560788151421/" rel="noopener noreferrer" target="_blank" title="Facebook"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14.2 21v-8h2.7l.4-3.2h-3.1V7.7c0-.9.3-1.5 1.6-1.5h1.7V3.3c-.3 0-1.4-.1-2.7-.1-2.7 0-4.5 1.6-4.5 4.6v2H7.5V13h2.8v8z" fill="currentColor" stroke="none"></path></svg></a></div></div><div class="footer-col"><h3>What we do</h3><a href="../services.html">Brand strategy</a><a href="../services.html">Digital marketing</a><a href="../services.html">Public relations</a><a href="../services.html">Web development</a><a href="../services.html">SEO &amp; performance</a></div><div class="footer-col"><h3>Explore</h3><a href="../about.html">About us</a><a href="../projects.html">Projects</a><a href="../people.html">Our people</a><a href="../blog/index.html">Business Stories</a><a href="../admin/">Publisher access</a><a href="../swyft-pass.html">Swyft Pass</a><a href="../contact.html">Contact</a></div><div class="footer-col"><h3>Talk to our team</h3><p><strong>Ahmedabad</strong><br/>707, Iscon Elegance, Near Shapath-V, S.G. Highway, Ahmedabad 380015<br/><a href="tel:07966168548">079 6616 8548</a><br/><a href="tel:+917096427107">+91 70964 27107</a><br/><a href="tel:+919978994010">+91 99789 94010</a><br/><a href="mailto:info@swyftmedia.in">info@swyftmedia.in</a></p><p><strong>Gandhidham</strong><br/>Plot No. 108, Sector 1A, Gandhidham-Kutch, Gujarat 370201<br/><a href="tel:+919512470015">+91 95124 70015</a><br/><a href="mailto:info@swyftmedia.in">info@swyftmedia.in</a></p></div></div><div class="footer-bottom"><span>© <span data-current-year="">${new Date().getUTCFullYear()}</span> Swyft Media. All rights reserved.</span><span>Branding · Digital · PR · Creative</span></div></div></footer>`;
 }
 
 function jsonLd(obj) {
@@ -515,7 +515,7 @@ function listingPage(posts, legacyPosts) {
     url: `${SITE_URL}/blog/`,
     publisher: {
       '@type': 'Organization',
-      name: 'Swyft Media Productions',
+      name: 'Swyft Media',
       url: SITE_URL
     },
     blogPost: itemList.map((entry) => entry.item)
@@ -690,12 +690,12 @@ function articlePage(post) {
     },
     author: {
       '@type': 'Organization',
-      name: post.author || 'Swyft Media Productions',
+      name: post.author || 'Swyft Media',
       url: SITE_URL
     },
     publisher: {
       '@type': 'Organization',
-      name: 'Swyft Media Productions',
+      name: 'Swyft Media',
       url: SITE_URL,
       logo: {
         '@type': 'ImageObject',
@@ -714,7 +714,7 @@ function articlePage(post) {
     : '';
 
   return `${head({
-    title: `${post.title} | Swyft Media Productions`,
+    title: `${post.title} | Swyft Media`,
     description: post.description,
     canonical: url,
     image: canonicalImage,
