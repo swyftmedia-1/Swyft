@@ -1,4 +1,4 @@
-name: Build and deploy Swyft Media to GitHub Pages
+name: Build and deploy Swyft Media to GitHub Pages 
 
 on:
   push:
