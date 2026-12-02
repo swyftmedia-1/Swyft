@@ -1,6 +1,7 @@
-# Swyft Media Website — refined multi-page edition
+# Swyft Media Website — New multi-page edition
+# Made by Sudhanshuu Bansal
 
-This is the refined Swyft Media website package. It keeps the existing multi-page design and real HTML page routing. The changes in this package are limited to the corrected About Us milestones and the separate username/password Business Stories publishing panel.
+This is the latest Swyft Media website package. It keeps the existing multi-page design and real HTML page routing. The changes in this package are limited to the corrected About Us milestones and the separate username/password Business Stories publishing panel.
 
 ## Main website pages
 
