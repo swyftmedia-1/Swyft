@@ -1,5 +1,5 @@
 ---
-title: "Smart Team Greater Impact, Turning Strategy into Results"
+title: "Smart Marketing Teams: Turning Brand Strategy into Measurable Growth"
 slug: "smart-marketing-teams-brand-strategy-growth"
 id: "042e3822-23a4-4149-8695-f31583a72585"
 date: 2026-12-03
@@ -8,7 +8,7 @@ featured_image: "https://raw.githubusercontent.com/swyftmedia-1/Swyft/main/conte
 author: "Swyft Media Productions"
 published: true
 created_at: "2026-12-03T09:56:35.442Z"
-updated_at: "2026-12-03T09:56:35.442Z"
+updated_at: "2026-12-03T09:57:43.651Z"
 ---
 
 Smart Marketing Teams: Turning Brand Strategy into Measurable Growth
