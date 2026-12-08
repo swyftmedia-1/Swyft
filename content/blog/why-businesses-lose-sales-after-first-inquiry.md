@@ -4,11 +4,11 @@ slug: "why-businesses-lose-sales-after-first-inquiry"
 id: "02178ab1-fc54-4932-81ac-4041cd64f2ad"
 date: 2026-12-08
 description: "Discover why businesses lose sales after the first inquiry and how effective follow-ups, lead nurturing and digital marketing can improve conversions"
-featured_image: "https://raw.githubusercontent.com/swyftmedia-1/Swyft/main/content/blog/upload/1796730424217-40c9922c5ebf4b21.png"
+featured_image: "https://raw.githubusercontent.com/swyftmedia-1/Swyft/main/content/blog/upload/1796730692843-8c0dfc4e4bb794a7.webp"
 author: "Swyft Media Productions"
 published: true
 created_at: "2026-12-08T10:42:49.039Z"
-updated_at: "2026-12-08T11:47:09.028Z"
+updated_at: "2026-12-08T11:51:36.536Z"
 ---
 
 Why Most Businesses Lose Sales After the First Inquiry And How to Stop It
