@@ -81,6 +81,32 @@
     }, { passive: true });
   });
 
+  // Services dropdown: desktop hover/click and keyboard; mobile submenu is always visible inside the hamburger.
+  document.querySelectorAll('.services-nav-group').forEach(function (group) {
+    var button = group.querySelector('.services-nav-toggle');
+    if (!button) return;
+    var desktop = window.matchMedia('(min-width: 981px)');
+    var hover = window.matchMedia('(hover: hover)');
+    function setSubmenu(open) {
+      group.classList.toggle('is-submenu-open', open);
+      button.setAttribute('aria-expanded', String(open));
+      button.setAttribute('aria-label', open ? 'Hide Services submenu' : 'Show Services submenu');
+    }
+    button.addEventListener('click', function () { setSubmenu(!group.classList.contains('is-submenu-open')); });
+    group.addEventListener('pointerenter', function () { if (desktop.matches && hover.matches) setSubmenu(true); });
+    group.addEventListener('pointerleave', function () { if (desktop.matches && hover.matches && !group.contains(document.activeElement)) setSubmenu(false); });
+    group.addEventListener('focusout', function (event) { if (!group.contains(event.relatedTarget)) setSubmenu(false); });
+    group.addEventListener('keydown', function (event) { if (event.key === 'Escape' && group.classList.contains('is-submenu-open')) { event.stopPropagation(); setSubmenu(false); button.focus(); } });
+    document.addEventListener('click', function (event) { if (!group.contains(event.target)) setSubmenu(false); });
+    desktop.addEventListener('change', function () { setSubmenu(false); });
+  });
+  // A directory URL works on the website; explicit index file supports offline file previews too.
+  if (window.location.protocol === 'file:') {
+    document.querySelectorAll('a[href$="services/digital-marketing/"]').forEach(function (link) {
+      link.setAttribute('href', link.getAttribute('href') + 'index.html');
+    });
+  }
+
   // Reveal sections as they enter the viewport.
   var io;
 
