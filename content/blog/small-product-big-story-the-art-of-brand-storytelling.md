@@ -1,5 +1,5 @@
 ---
-title: "Small Product. Big Story. The Art of Brand Storytelling"
+title: "Small Product. Big Story. Endless Responsibilities"
 slug: "small-product-big-story-the-art-of-brand-storytelling"
 id: "b83b2124-f9c5-4639-8089-f85a1c04d0df"
 date: 2026-12-23
@@ -8,7 +8,7 @@ featured_image: "https://raw.githubusercontent.com/swyftmedia-1/Swyft/main/conte
 author: "Swyft Media Productions"
 published: true
 created_at: "2026-12-23T10:44:28.092Z"
-updated_at: "2026-12-23T11:16:03.794Z"
+updated_at: "2026-12-23T11:16:34.692Z"
 ---
 
 ## Small Product. Big Story. How Creative Advertising Builds Memorable Brands
