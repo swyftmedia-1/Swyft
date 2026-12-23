@@ -6,9 +6,9 @@ date: 2026-12-23
 description: "Discover how Swyft Media uses creative advertising, visual storytelling and video production to turn everyday products into memorable brand stories."
 featured_image: "https://raw.githubusercontent.com/swyftmedia-1/Swyft/main/content/blog/upload/1798022663696-0112cfb4cecfa00c.webp"
 author: "Swyft Media Productions"
-published: false
+published: true
 created_at: "2026-12-23T10:44:28.092Z"
-updated_at: "2026-12-23T10:44:28.092Z"
+updated_at: "2026-12-23T11:12:27.917Z"
 ---
 
 ## Small Product. Big Story. How Creative Advertising Builds Memorable Brands
