@@ -30,7 +30,7 @@ function christmas(){
   festiveIcons:true, festiveIconCount:6, mobileFestiveIconCount:2, festiveIconSize:42, festiveIconSeconds:32,
   tree:true, cornerSize:38,
   constellationSize:125, constellationMorphSeconds:5, constellationAnchorSelector:'.hero', pointerInteraction:true,
-  startDate:'2026-12-25', endDate:'2026-12-25', pauseSelector:'.menu-toggle[aria-expanded="true"], .services-nav-toggle[aria-expanded="true"], dialog[open], [aria-modal="true"]',
+  startDate:'2026-12-25', endDate:'2026-12-25', pauseSelector:'.menu-toggle[aria-expanded="true"], dialog[open], [aria-modal="true"]',
   hideOnSaveData:true};
  const cfg=Object.assign({},defaults,window.AuroraChristmasConfig||{});
  window.AuroraChristmas?.destroy?.();
@@ -216,7 +216,7 @@ function newyear(){
  for(let i=0;i<24;i++){const s=document.createElement('i');s.className='star'+(i>=10?' desktop':'');s.style.cssText=`--x:${i%2?88+(i*3)%10:2+(i*3)%10}%;--y:${12+(i*19)%76}%;--delay:-${i*.41}s`;stage.append(s);}
  document.body.append(host);
 }
-function sync(){if(stopped)return;const next=seasonAt(Date.now());if(next!==mode){window.AuroraChristmas?.destroy?.();host?.remove();host=null;mode=next;if(next==='christmas')christmas();if(next==='newyear')newyear();}if(host)host.toggleAttribute('data-paused',document.hidden||!!document.querySelector('.menu-toggle[aria-expanded="true"], .services-nav-toggle[aria-expanded="true"], dialog[open], [aria-modal="true"]'));clearTimeout(timer);const now=Date.now();const boundary=[christmasStart,christmasEnd,newYearStart,end].find(t=>t>now);if(boundary)timer=setTimeout(sync,Math.min(1000,Math.max(1,boundary-now)));}
+function sync(){if(stopped)return;const next=seasonAt(Date.now());if(next!==mode){window.AuroraChristmas?.destroy?.();host?.remove();host=null;mode=next;if(next==='christmas')christmas();if(next==='newyear')newyear();}if(host)host.toggleAttribute('data-paused',document.hidden||!!document.querySelector('.menu-toggle[aria-expanded="true"], dialog[open], [aria-modal="true"]'));clearTimeout(timer);const now=Date.now();const boundary=[christmasStart,christmasEnd,newYearStart,end].find(t=>t>now);if(boundary)timer=setTimeout(sync,Math.min(1000,Math.max(1,boundary-now)));}
 window.SwyftSeasonal={destroy(){stopped=true;clearTimeout(timer);document.removeEventListener('visibilitychange',sync);document.removeEventListener('DOMContentLoaded',sync);window.AuroraChristmas?.destroy?.();host?.remove();}};
 document.addEventListener('visibilitychange',sync);if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',sync,{once:true});else sync();
 })();
