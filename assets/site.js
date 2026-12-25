@@ -414,3 +414,16 @@ if (document.readyState === 'loading') {
   window.setTimeout(showPassPopup, 3500);
 }
 })();
+
+
+/* SWYFT seasonal decoration: shared loader, including generated blog articles. */
+(function () {
+  'use strict';
+  var current = document.currentScript;
+  if (!current || !current.src || window.self !== window.top) return;
+  if (document.querySelector('script[data-swyft-christmas]')) return;
+  var script = document.createElement('script');
+  script.src = new URL('aurora-christmas.js', current.src).href;
+  script.setAttribute('data-swyft-christmas', '');
+  document.head.appendChild(script);
+})();
