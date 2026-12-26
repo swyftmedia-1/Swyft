@@ -237,6 +237,25 @@
 
                 </div>
 
+                <div class="hero-showreel-trigger">
+                    <button
+                        class="hero-play-circle"
+                        type="button"
+                        data-video-modal-open
+                        data-video-src="assets/showreel.mp4"
+                        aria-label="Play Swyft Media showreel video"
+                    >
+                        <span class="hero-play-pulse" aria-hidden="true"></span>
+                        <span class="hero-play-ring" aria-hidden="true"></span>
+                        <span class="hero-play-core" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor">
+                                <path d="M8 5.2v13.6a.8.8 0 0 0 1.22.68l10.6-6.8a.8.8 0 0 0 0-1.36L9.22 4.52A.8.8 0 0 0 8 5.2z"/>
+                            </svg>
+                        </span>
+                    </button>
+                    <!-- <span class="hero-play-label">Play Showreel</span> -->
+                </div>
+
                 <div class="hero-image-overlay">
                     <span class="hero-image-chip">
                         STRATEGY · CREATIVE · GROWTH
@@ -637,8 +656,64 @@
         </div>
     </footer>
 
+    <!-- Hero Video Modal -->
+    <dialog class="video-modal" id="hero-video-modal" aria-label="Swyft Media showreel">
+        <div class="video-modal-inner">
+            <button class="video-modal-close" type="button" data-video-modal-close aria-label="Close video">✕</button>
+            <div class="video-modal-frame">
+                <video
+                    id="hero-video-player"
+                    controls
+                    playsinline
+                    preload="metadata"
+                >
+                    <source src="assets/showreel.mp4" type="video/mp4">
+                    Your browser does not support HTML5 video.
+                </video>
+            </div>
+        </div>
+    </dialog>
+
     <!-- JavaScript -->
     <script src="assets/site.js" defer></script>
+    <script>
+    (() => {
+        const modal = document.getElementById('hero-video-modal');
+        const player = document.getElementById('hero-video-player');
+        const openBtn = document.querySelector('[data-video-modal-open]');
+        const closeBtn = document.querySelector('[data-video-modal-close]');
+        if (!modal || !player || !openBtn || !closeBtn) return;
+
+        function openVideo() {
+            const src = (openBtn.dataset.videoSrc || '').trim();
+            if (src && player.getAttribute('src') !== src) {
+                player.src = src;
+            }
+            modal.showModal();
+            player.currentTime = 0;
+            const playPromise = player.play();
+            if (playPromise && typeof playPromise.catch === 'function') {
+                playPromise.catch(() => {});
+            }
+        }
+
+        function closeVideo() {
+            player.pause();
+            player.currentTime = 0;
+            modal.close();
+        }
+
+        openBtn.addEventListener('click', openVideo);
+        closeBtn.addEventListener('click', closeVideo);
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) closeVideo();
+        });
+        modal.addEventListener('cancel', () => {
+            player.pause();
+            player.currentTime = 0;
+        });
+    })();
+    </script>
 
 </body>
 </html>
