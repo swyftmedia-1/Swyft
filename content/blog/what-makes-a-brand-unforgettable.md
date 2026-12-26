@@ -8,10 +8,10 @@ featured_image: "https://raw.githubusercontent.com/swyftmedia-1/Swyft/main/conte
 author: "Swyft Media Productions"
 published: true
 created_at: "2026-12-26T10:02:28.460Z"
-updated_at: "2026-12-26T10:02:28.460Z"
+updated_at: "2026-12-26T10:24:36.253Z"
 ---
 
-**Small Sketch. Big Impact. How Creative Ideas Build Powerful Brands**
+# Small Sketch. Big Impact. How Creative Ideas Build Powerful Brands
 
 Every great brand campaign begins with a simple idea. It could be a rough sketch on paper, a random thought during a brainstorming session or a conversation over coffee. What makes the difference is how that idea is brought to life.
 
