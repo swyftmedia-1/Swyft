@@ -6,9 +6,9 @@ date: 2026-12-31
 description: "Welcome 2027 with Swyft Media. Explore how creative storytelling, branding, video production and digital marketing can shape your brand’s journey."
 featured_image: "https://raw.githubusercontent.com/swyftmedia-1/Swyft/main/content/blog/upload/1798718089613-b24c5ec3de8932f4.webp"
 author: "Swyft Media Productions"
-published: true
+published: false
 created_at: "2026-12-31T07:29:11.178Z"
-updated_at: "2026-12-31T11:59:33.546Z"
+updated_at: "2026-12-31T12:00:51.227Z"
 ---
 
 # A New Year. A New Script. Your Direction.
