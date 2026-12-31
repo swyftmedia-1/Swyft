@@ -2,13 +2,13 @@
 title: "365 Frames, Endless Stories | Happy New Year 2027"
 slug: "new-year-2027"
 id: "e1c7020c-5a18-4d35-9343-c6f8fba0dbc7"
-date: 2026-12-31
+date: 2027-01-01
 description: "Welcome 2027 with Swyft Media. Explore how creative storytelling, branding, video production and digital marketing can shape your brand’s journey."
 featured_image: "https://raw.githubusercontent.com/swyftmedia-1/Swyft/main/content/blog/upload/1798718089613-b24c5ec3de8932f4.webp"
 author: "Swyft Media Productions"
-published: false
+published: true
 created_at: "2026-12-31T07:29:11.178Z"
-updated_at: "2026-12-31T12:00:51.227Z"
+updated_at: "2026-12-31T12:01:10.310Z"
 ---
 
 # A New Year. A New Script. Your Direction.
