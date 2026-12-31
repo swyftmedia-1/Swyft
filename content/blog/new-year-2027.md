@@ -8,10 +8,10 @@ featured_image: "https://raw.githubusercontent.com/swyftmedia-1/Swyft/main/conte
 author: "Swyft Media Productions"
 published: true
 created_at: "2026-12-31T07:29:11.178Z"
-updated_at: "2026-12-31T11:56:46.964Z"
+updated_at: "2026-12-31T11:59:33.546Z"
 ---
 
-# 365 Frames, Endless Stories | Happy New Year 2027
+# A New Year. A New Script. Your Direction.
 
 What if the next 365 days were a film?
 
