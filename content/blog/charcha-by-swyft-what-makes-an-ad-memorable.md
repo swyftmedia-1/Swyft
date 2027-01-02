@@ -2,13 +2,13 @@
 title: "What Makes an Ad Memorable? | Charcha by Swyft"
 slug: "charcha-by-swyft-what-makes-an-ad-memorable"
 id: "0b35c1c9-19f5-4571-a4a7-2066cc55d565"
-date: 2027-01-01
+date: 2027-01-02
 description: "Explore how creative advertising and word-of-mouth marketing turn everyday ideas into memorable brand conversations in Charcha by Swyft’s first edition."
 featured_image: "https://raw.githubusercontent.com/swyftmedia-1/Swyft/main/content/blog/upload/1798810100714-a2d0cafd57fa56f8.webp"
 author: "Swyft Media Productions"
 published: true
 created_at: "2027-01-01T13:28:24.868Z"
-updated_at: "2027-01-02T07:00:08.509Z"
+updated_at: "2027-01-02T07:07:48.980Z"
 ---
 
 # Ad Khatam. Charcha Shuru. What Makes an Ad Worth Talking About?
