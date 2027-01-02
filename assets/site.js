@@ -233,7 +233,7 @@
     'Hello Swyft Media, I would like to know more about Swyft Pass.';
 
   var whatsappUrl =
-    'https://wa.me/918866205765?text=' +
+    'https://wa.me/917096427107?text=' +
     encodeURIComponent(whatsappMessage);
 
   function showPassPopup() {
@@ -327,11 +327,11 @@
             'aria-hidden="true"></span>' +
 
           '<a class="pass-popup-call-link" ' +
-            'href="tel:+918866205765">' +
+            'href="tel:+917096427107">' +
             '<span class="pass-popup-call-label">' +
               'CALL US DIRECTLY' +
             '</span>' +
-            '+91 8866205765' +
+            '+91 7096427107' +
           '</a>' +
 
         '</div>' +
